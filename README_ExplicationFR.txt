@@ -73,12 +73,14 @@ Mais encore une fois, elle ne m’a pas remplacée.
 J’avais toutes les idées, je savais ce que je faisais, je savais comment le faire, et j'aimais ça. C'est l'important. 
 
 Maintenant, l’IA est en train de fermer tous les problèmes. Je n’ai, encore une fois, plus la force de relire ces 200 pages.
-Je n’ai même pas envie de publier la dernière version de mon manuscrit. Je pense plutôt publier une version légèrement plus ancienne, pour des raisons de praticité.
+Je n’ai même pas envie de publier la dernière version de mon manuscrit. 
+Je pense plutôt publier une version légèrement plus ancienne, pour des raisons de praticité.
 Mais je ne suis certainement, certainement pas dégoûté. Je suis fier et ma passion est encore extrêmement forte.
-Mais bon. J’ai peur que des gens pensent que c’est du slop, que c’est un travail inintéressant, trop long, que ça me donne une mauvaise image. 
+Mais bon. J’ai peur que des gens pensent que c’est du "slop", que c’est un travail inintéressant, 
+trop long, que ça me donne une mauvaise image. Je n'ai pas peur du regard des autres. 
 
 Maintenant, je publie. Et peut-être que, il y a très peu de contributions. 
-Surtout face à tous les résultats qui sont arrivés et qui arrivent. 
+Surtout face à tous les résultats qui sont arrivés durant la période où j'écris ceci. 
 Mais en fait, vous savez quoi ? J’ai 16 ans. 
 Et je publie maintenant ce travail, non plus pour contribuer, mais juste pour montrer ce que j’ai fait.
 
