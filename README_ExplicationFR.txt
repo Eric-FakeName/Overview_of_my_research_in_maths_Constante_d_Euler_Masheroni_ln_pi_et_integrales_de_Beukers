@@ -46,7 +46,9 @@ je me suis dit que c’était presque une thèse.
 Et je n’y toucherai plus.
 Je n’ai plus la force de la relire.
 Je n’ai plus la force de continuer.
-Je ne pouvais plus m’arrêter avant, car j’aimais trop ce que je faisais. Mais maintenant que l’IA est en train de tout prouver, je ne vois plus d’intérêt. Shanuel, périodes, zeta impairs, Catalan… Tant de problèmes fermés. 
+Je ne pouvais plus m’arrêter avant, car j’aimais trop ce que je faisais. 
+Mais maintenant que l’IA est en train de tout prouver, je ne vois plus d’intérêt. Shanuel, périodes, zeta impairs, Catalan… 
+Tant de problèmes fermés. 
 
 Et puis, en fait, j’ai réalisé que, peut-être, mon travail ne contenait malheureusement pas beaucoup de choses intéressantes. 
 Je sais que tout ce que j’ai fait ne valait plus rien. Certes, j’ai trouvé des critères d’irrationalité pour le logarithme de 
