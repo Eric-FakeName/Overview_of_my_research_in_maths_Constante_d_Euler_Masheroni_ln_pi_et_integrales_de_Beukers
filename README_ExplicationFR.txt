@@ -1,51 +1,61 @@
-Quelle déception.
+S'il vous plaÃ®t, lisez ces deux petites pages attentivement. 
 
-Par où commencer ? C’était il y a plusieurs paquets de mois. J’ai découvert ma passion : les maths. Cette passion était vraiment, vraiment énorme. Comme je dis toujours, c’était un surcroît de passion. Chaque jour, je passais au minimum 3 heures à apprendre des choses, et souvent j’utilisai mes nuits pour le faire. Et je ne faisais que ça. Pendant un an. QUE ça. 
 
-Ce que je voulais, face à toute cette beauté, la beauté des nombres, c’était trouver un nouveau résultat, en apportant une preuve intéressante. 
-Mon rêve : contribuer.
+Quelle dÃ©ception.
 
-Alors, j’ai essayé. J’ai râté. Alors j’ai réessayé. Et jai continué. Au début, je visais simplement une étude de la constante d’Euler-Masheroni, et pendant plusiurs mois j’ai étudié des choses très spécifiques sur elle... Mais un peu plus tard, je voulais plutôt démontrer l’irrationalité d’une constante dont on ne connaissait pas encore la nature. N’importe laquelle, du moment que la preuve soit vraiment intéressante. Mon but n’étais pas de fermer un problème important. Je visais juste une contribution, non pas par modestie, mais par justesse, et par désir. 
-Alors… J’ai fait de la recherche. Encore une fois, je ne faisais que ça, mais avec tellement, tellement de plaisir. Tellement d’amour. Tellement de passion.
-C’est triste de savoir que les gens sont dégoûtés des maths à cause du lycée. Les maths que je manipulait n’avaient bien sûr tellement rien à voir. J’aimerais tellement que les gens sachent à côté de quoi ils pouvaient passer à côté. Mais bref. 
+Par oÃ¹ commencerÂ ? Câ€™Ã©tait il y a plusieurs paquets de mois. Jâ€™ai dÃ©couvert ma passionÂ : les maths. 
+Cette passion Ã©tait vraiment, vraiment Ã©norme. Comme je dis toujours, câ€™Ã©tait un surcroÃ®t de passion. 
+Chaque jour, je passais au minimum 3 heures Ã  apprendre des choses, et souvent jâ€™utilisai mes nuits pour le faire. 
+Et je ne faisais que Ã§a. Pendant un an. QUE Ã§a. 
 
-Ce que je voulais vraiment, c’est juste contribuer un peu. Pas pour se rappeller de mon nom, pas pour impressionner, absolument pas. Je voulais apporter quelque chose de nouveau. 
+Ce que je voulais, face Ã  toute cette beautÃ©, la beautÃ© des nombres, câ€™Ã©tait trouver un nouveau rÃ©sultat, 
+en apportant une preuve intÃ©ressante. 
+Mon rÃªveÂ : contribuer.
 
-Et j’ai sacrifié des centaines et des centaines et des centaines d’heures. J’ai un peu sacrifié mes notes à l’école. J’ai sacrifié mes amis. Mes relations sociales. J’ai sacrifié beaucoup de choses. Mais je ne pouvais plus m’arrêter, tant j’aimerais ce que je faisais.
+Alors, jâ€™ai essayÃ©. Jâ€™ai rÃ¢tÃ©. Alors jâ€™ai rÃ©essayÃ©. Et jai continuÃ©. Au dÃ©but, 
+je visais simplement une Ã©tude de la constante dâ€™Euler-Masheroni, 
+et pendant plusiurs mois jâ€™ai Ã©tudiÃ© des choses trÃ¨s spÃ©cifiques sur elle... 
+Mais un peu plus tard, je voulais plutÃ´t dÃ©montrer lâ€™irrationalitÃ© dâ€™une constante dont on ne connaissait pas encore la nature. Nâ€™importe laquelle, du moment que la preuve soit vraiment intÃ©ressante. Mon but nâ€™Ã©tais pas de fermer un problÃ¨me important. Je visais juste une contribution, non pas par modestie, mais par justesse, et par dÃ©sir. 
+Alorsâ€¦ Jâ€™ai fait de la recherche. Encore une fois, je ne faisais que Ã§a, mais avec tellement, tellement de plaisir. Tellement dâ€™amour. Tellement de passion.
+Câ€™est triste de savoir que les gens sont dÃ©goÃ»tÃ©s des maths Ã  cause du lycÃ©e. Les maths que je manipulait nâ€™avaient bien sÃ»r tellement rien Ã  voir. Jâ€™aimerais tellement que les gens sachent Ã  cÃ´tÃ© de quoi ils pouvaient passer Ã  cÃ´tÃ©. Mais bref. 
 
-Alors voilà. Petit à petit, sous mes yeux, l’intelligence artificielle a commencée à prouver un par un tous les problèmes les plus importants. J’ai petit à petit arrêté, voyant mon domaine, et le domaine de tant d’autres, s’effondrer sous mes yeux. Des pleurs ont coulé, aussi bien chez moi que chez les chercheurs.
-En novembre, bien que j’avais presque terminé d’écrire, j’ai arrêté.
+Ce que je voulais vraiment, câ€™est juste contribuer un peu. Pas pour se rappeller de mon nom, pas pour impressionner, absolument pas. Je voulais apporter quelque chose de nouveau. 
 
-Au début, je voulais étudier au maximum que je pouvais la constante d’Euler-Masheroni. Puis je suis passé de 20 pages, à 50… Je m’étais élargi. Puis, de 50… à 100. Puis aux 200 pages, je me suis dit que c’était presque une thèse.
-À quoi bon faire ça à 15 ans. Suis-je fou.
-À l’heure où j’écris ces lignes, nous sommes en décembre 2026, 1 ou 2 mois que je n’ai pas touché à « ma thèse ».
-Et je n’y toucherai plus.
-Je n’ai plus la force de la relire.
-Je n’ai plus la force de continuer.
-Je ne pouvais plus m’arrêter avant, car j’aimais trop ce que je faisais. Mais maintenant que l’IA est en train de tout prouver, je ne vois plus d’intérêt. Shanuel, périodes, zeta impairs, Catalan… Tant de problèmes fermés. 
+Et jâ€™ai sacrifiÃ© des centaines et des centaines et des centaines dâ€™heures. Jâ€™ai un peu sacrifiÃ© mes notes Ã  lâ€™Ã©cole. Jâ€™ai sacrifiÃ© mes amis. Mes relations sociales. Jâ€™ai sacrifiÃ© beaucoup de choses. Mais je ne pouvais plus mâ€™arrÃªter, tant jâ€™aimerais ce que je faisais.
 
-Et puis, en fait, j’ai réalisé que, peut-être, mon travail ne contenait malheureusement pas beaucoup de choses intéressantes. Je sais que tout ce que j’ai fait ne valait plus rien. Certes, j’ai trouvé des critères d’irrationalité pour le logarithme de la constante de Glaisher-Kinkelin, comme Sondow, mais est-ce vraiment intéressant ? C’est un peu mon seul nouvel apport... Je n’ai pas l’impression d’avoir contribué. J’ai peur d’avoir fait une synthèse de tout ce que j’ai appris, et puis c’est tout.
+Alors voilÃ . Petit Ã  petit, sous mes yeux, lâ€™intelligence artificielle a commencÃ©e Ã  prouver un par un tous les problÃ¨mes les plus importants. Jâ€™ai petit Ã  petit arrÃªtÃ©, voyant mon domaine, et le domaine de tant dâ€™autres, sâ€™effondrer sous mes yeux. Des pleurs ont coulÃ©, aussi bien chez moi que chez les chercheurs.
+En novembre, bien que jâ€™avais presque terminÃ© dâ€™Ã©crire, jâ€™ai arrÃªtÃ©.
 
-Je n’ai plus envie de la relire. Je sais qu’il y a TELLEMENT de problèmes. Tellement d’incohérences. Et qu’il y a énormément de choses qui existent déjà très bien dans la littérature, des répétitions, des trivialités. Vraiment. Énormément. Moi qui voulais tant contribuer. Ai-je échoué ? Peut-être. Mais quelle importance ? Même si je n’est pas atteint mon objectif, je suis fier de moi. Parce que j’ai fait tout cela à mes 15 et 16 ans. Pendant deux ans, je n’ai pas cessé d’avoir des idées. J’étais créatif tout le temps. J’ai pensé à des choses dont les chercheurs n’avaient pas forcément pensé. Et j’aimais faire ça. J’adorais même. Peut-être même trop. Et alors ?
+Au dÃ©but, je voulais Ã©tudier au maximum que je pouvais la constante dâ€™Euler-Masheroni. Puis je suis passÃ© de 20 pages, Ã  50â€¦ Je mâ€™Ã©tais Ã©largi. Puis, de 50â€¦ Ã  100. Puis aux 200 pages, je me suis dit que câ€™Ã©tait presque une thÃ¨se.
+Ã€ quoi bon faire Ã§a Ã  15 ans. Suis-je fou.
+Ã€ lâ€™heure oÃ¹ jâ€™Ã©cris ces lignes, nous sommes en dÃ©cembre 2026, 1 ou 2 mois que je nâ€™ai pas touchÃ© Ã  Â«Â ma thÃ¨seÂ Â».
+Et je nâ€™y toucherai plus.
+Je nâ€™ai plus la force de la relire.
+Je nâ€™ai plus la force de continuer.
+Je ne pouvais plus mâ€™arrÃªter avant, car jâ€™aimais trop ce que je faisais. Mais maintenant que lâ€™IA est en train de tout prouver, je ne vois plus dâ€™intÃ©rÃªt. Shanuel, pÃ©riodes, zeta impairs, Catalanâ€¦ Tant de problÃ¨mes fermÃ©s. 
 
-Oui, je l’admet, sans rancune ni honte : un tel travail, à mon âge avec l’école à côté, je ne peux pas l’écrire à la main. Et maintenant que l’IA existe, évidemment qu’elle a pratiquement tout rédigée.
-J’ai quand même énormément écrit moi-même. Mais sans l’IA, cela m’aurai beaucoup plus de temps. Alors, oui, l’IA m’a aidée, et même énormément, à la rédaction et à la vérification. 
-Mais elle ne m’a pas remplacée.
-Encore une fois, j’avais toutes les idées, je savais ce que je faisais, et je savais comment le faire.
+Et puis, en fait, jâ€™ai rÃ©alisÃ© que, peut-Ãªtre, mon travail ne contenait malheureusement pas beaucoup de choses intÃ©ressantes. Je sais que tout ce que jâ€™ai fait ne valait plus rien. Certes, jâ€™ai trouvÃ© des critÃ¨res dâ€™irrationalitÃ© pour le logarithme de la constante de Glaisher-Kinkelin, comme Sondow, mais est-ce vraiment intÃ©ressantÂ ? Câ€™est un peu mon seul nouvel apport... Je nâ€™ai pas lâ€™impression dâ€™avoir contribuÃ©. Jâ€™ai peur dâ€™avoir fait une synthÃ¨se de tout ce que jâ€™ai appris, et puis câ€™est tout.
 
-Maintenant, l’IA est en train de fermer tous les problèmes. Je n’ai, encore une fois, plus la force de relire ces 200 pages.
-Je n’ai même pas envie de publier la dernière version de mon manuscrit. Je pense plutôt publier une version légèrement plus ancienne, pour des raisons de praticité.
-Mais je ne suis certainement, certainement pas dégoûté. Je suis fier et ma passion est encore extrêmement forte.
-Mais bon. J’ai peur que des gens pensent que c’est du slop, que c’est un travail inintéressant, trop long, que ça me donne une mauvaise image. 
+Je nâ€™ai plus envie de la relire. Je sais quâ€™il y a TELLEMENT de problÃ¨mes. Tellement dâ€™incohÃ©rences. Et quâ€™il y a Ã©normÃ©ment de choses qui existent dÃ©jÃ  trÃ¨s bien dans la littÃ©rature, des rÃ©pÃ©titions, des trivialitÃ©s. Vraiment. Ã‰normÃ©ment. Moi qui voulais tant contribuer. Ai-je Ã©chouÃ©Â ? Peut-Ãªtre. Mais quelle importanceÂ ? MÃªme si je nâ€™est pas atteint mon objectif, je suis fier de moi. Parce que jâ€™ai fait tout cela Ã  mes 15 et 16 ans. Pendant deux ans, je nâ€™ai pas cessÃ© dâ€™avoir des idÃ©es. Jâ€™Ã©tais crÃ©atif tout le temps. Jâ€™ai pensÃ© Ã  des choses dont les chercheurs nâ€™avaient pas forcÃ©ment pensÃ©. Et jâ€™aimais faire Ã§a. Jâ€™adorais mÃªme. Peut-Ãªtre mÃªme trop. Et alorsÂ ?
 
-Aujourd’hui, je publie. Et peut-être que, il y a très peu de contributions. Surtout face à tous les résultats qui sont arrivés et qui arrivent. Mais en fait, vous savez quoi ? J’ai 16 ans. Et je publie maintenant ce travail, non plus pour contribuer, mais juste pour montrer ce que j’ai fait.
+Oui, je lâ€™admet, sans rancune ni honteÂ : un tel travail, Ã  mon Ã¢ge avec lâ€™Ã©cole Ã  cÃ´tÃ©, je ne peux pas lâ€™Ã©crire Ã  la main. Et maintenant que lâ€™IA existe, Ã©videmment quâ€™elle a pratiquement tout rÃ©digÃ©e.
+Jâ€™ai quand mÃªme Ã©normÃ©ment Ã©crit moi-mÃªme. Mais sans lâ€™IA, cela mâ€™aurai beaucoup plus de temps. Alors, oui, lâ€™IA mâ€™a aidÃ©e, et mÃªme Ã©normÃ©ment, Ã  la rÃ©daction et Ã  la vÃ©rification. 
+Mais elle ne mâ€™a pas remplacÃ©e.
+Encore une fois, jâ€™avais toutes les idÃ©es, je savais ce que je faisais, et je savais comment le faire.
 
-Je me fiche du regard des autres. Je me fiche des incohérences de ce « brouillon », qui représente assez bien ma thèse, mais pas du tout ce que je voulais faire. Et je sais que personne ne va lire plus de 15 pages d’affilée. Mais ce n’est plus le but du tout. 
+Maintenant, lâ€™IA est en train de fermer tous les problÃ¨mes. Je nâ€™ai, encore une fois, plus la force de relire ces 200 pages.
+Je nâ€™ai mÃªme pas envie de publier la derniÃ¨re version de mon manuscrit. Je pense plutÃ´t publier une version lÃ©gÃ¨rement plus ancienne, pour des raisons de praticitÃ©.
+Mais je ne suis certainement, certainement pas dÃ©goÃ»tÃ©. Je suis fier et ma passion est encore extrÃªmement forte.
+Mais bon. Jâ€™ai peur que des gens pensent que câ€™est du slop, que câ€™est un travail inintÃ©ressant, trop long, que Ã§a me donne une mauvaise image. 
+
+Aujourdâ€™hui, je publie. Et peut-Ãªtre que, il y a trÃ¨s peu de contributions. Surtout face Ã  tous les rÃ©sultats qui sont arrivÃ©s et qui arrivent. Mais en fait, vous savez quoiÂ ? Jâ€™ai 16 ans. Et je publie maintenant ce travail, non plus pour contribuer, mais juste pour montrer ce que jâ€™ai fait.
+
+Je me fiche du regard des autres. Je me fiche des incohÃ©rences de ce Â«Â brouillonÂ Â», qui reprÃ©sente assez bien ma thÃ¨se, mais pas du tout ce que je voulais faire. Et je sais que personne ne va lire plus de 15 pages dâ€™affilÃ©e. Mais ce nâ€™est plus le but du tout. 
 
 Je sais que maintenant, ce travail ne vaut rien. Mais il vaut mes efforts. 
-Maintenant, je veux juste montrer ce que j’ai fait.
-Et j’en suis fier.
+Maintenant, je veux juste montrer ce que jâ€™ai fait.
+Et jâ€™en suis fier.
 
 
 
-Et je reviendrai dans le futur, si l’IA n’a pas tout résolu. 
+Et je reviendrai dans le futur, si lâ€™IA nâ€™a pas tout rÃ©solu. 
