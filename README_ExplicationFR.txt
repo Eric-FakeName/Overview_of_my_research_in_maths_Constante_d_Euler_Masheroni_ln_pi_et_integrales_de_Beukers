@@ -88,7 +88,7 @@ Je me fiche du regard des autres. Je me fiche des incohérences de ce « brouil
 mais pas du tout ce que je voulais faire. Et je sais que personne ne va lire plus de 15 pages d’affilée. 
 Mais ce n’est plus le but du tout. 
 
-Je sais que maintenant, ce travail ne vaut rien. Mais il vaut mes efforts. 
+Je sais que maintenant, ce travail ne vaut plus grand-chose. Mais il vaut mes efforts. 
 Maintenant, je veux juste montrer ce que j’ai fait.
 Et j’en suis fier.
 
